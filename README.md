@@ -4,7 +4,7 @@ An explainable resume checker and job recommender for Malaysian job seekers. Upl
 
 Built by [Pebblefox](https://github.com/pebblefoxapps). Originally developed as a final-year Computer Science project.
 
-> **Also available as an AI agent skill.** The scorer and job matching are packaged as **Resume ATS Checker** for Claude Code, Codex, Cursor and other agents on [Agensi](https://www.agensi.io).
+> **Also available as an AI agent skill.** The scorer and job matching are packaged as [**Resume ATS Checker**](https://www.agensi.io/skills/resume-ats-checker) for Claude Code, Codex, Cursor and other agents on Agensi.
 
 ## What the score means
 
