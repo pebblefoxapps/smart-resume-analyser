@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+env/
+ENV/
+backend/venv/
+.venv/
+
+# Environment variables (secrets)
+.env
+backend/.env
+*.env.local
+.env.*.local
+
+# ML model files (too large for git)
+*.pkl
+*.joblib
+*.h5
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Cached data
+.cache/
+backend/data/cache/
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Personal resumes (may contain personal data)
+backend/data/raw/*.pdf
+backend/data/raw/*.docx
+
+# Large datasets
+backend/data/labeled/resume_atlas.csv
+
+# SQLite databases
+*.db
+
+# Temporary and debug files
+tmp/
+temp/
+*.tmp
+*_output.txt
+*_debug.txt
+*_test_output.*
